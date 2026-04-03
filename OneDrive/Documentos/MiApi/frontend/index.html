@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRUD Productos</title>
+</head>
+<style>
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+input, button {
+    margin: 5px;
+    padding: 5px;
+}
+</style>
+<body>
+
+<h2>Agregar Producto</h2>
+
+<input type="text" id="nombre" placeholder="Nombre">
+<input type="number" id="precio" placeholder="Precio">
+<button onclick="crear()">Guardar</button>
+
+<h2>Lista de Productos</h2>
+<ul id="lista"></ul>
+
+<script src="app.js"></script>
+</body>
+</html>
